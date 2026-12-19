@@ -1,0 +1,20 @@
+h1{
+    color: blueviolet;
+}
+button{
+    color: brown;
+    padding: 10px,20px,30px,40px;
+    background-color: blueviolet;
+    margin-left: 10px;
+    margin-top: 300px;
+    
+}
+.div1{
+    padding-bottom: 100px;
+    margin-bottom: 100px;
+    background-color: rgb(182, 182, 182);
+    width: 50%;
+    height: 100px;
+    border: 15px solid red;
+    padding: 30px;
+}
